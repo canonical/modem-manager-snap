@@ -1,3 +1,23 @@
+2026-12-07 modem-manager 1.23.4-3
+
+  [ alfonsosanchezbeato <alfonso.sanchez-beato@canonical.com> ]
+  * patch: add support for Telit Cinterion TX62-W-C
+    Merge pull request #17 from lorenzo-medici/add-TX62-support
+
+  [ Meulengracht <the_meulengracht@hotmail.com> ]
+  * Update workflow permissions and architectures for snap-24
+    Merge pull request #25 from canonical/copilot/workflow-permissions-snap-24-c0c9cfbf
+
+  [ Changes in primed packages ]
+  
+  libmbim-glib4, libmbim-proxy, libmbim-utils (built from libmbim) updated from 1.31.2-0ubuntu3 to 1.31.2-0ubuntu3.1:
+  
+    libmbim (1.31.2-0ubuntu3.1) noble; urgency=medium
+  
+      * Add Intel mbim service to send AT command (LP: #2121842)
+  
+     -- Dirk Su <dirk.su@canonical.com>  Thu, 09 Oct 2025 15:32:21 +0800
+  
 2024-06-18 modem-manager 1.23.4-2
 
   [ Changes in primed packages ]
