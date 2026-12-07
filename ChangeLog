@@ -1,3 +1,37 @@
+2026-12-07 modem-manager 1.20.0-3
+
+  [ Meulengracht <the_meulengracht@hotmail.com> ]
+  * Set workflow permissions for snap-22
+    Merge pull request #23 from canonical/copilot/workflow-permissions-snap-22-c0c9cfbf
+
+  [ Changes in primed packages ]
+  
+  libmbim-glib4, libmbim-proxy, libmbim-utils (built from libmbim) updated from 1.28.0-1~ubuntu20.04.1 to 1.28.0-1~ubuntu20.04.2:
+  
+    libmbim (1.28.0-1~ubuntu20.04.2) jammy; urgency=medium
+  
+      * Add fibocom mbim service to send at command (LP: #2076221)
+  
+     -- Dirk Su <dirk.su@canonical.com>  Wed, 07 Aug 2024 17:12:34 +0800
+  
+  libmm-glib0, modemmanager (built from modemmanager) updated from 1.20.0-1~ubuntu22.04.2 to 1.20.0-1~ubuntu22.04.4:
+  
+    modemmanager (1.20.0-1~ubuntu22.04.4) jammy; urgency=medium
+  
+      * Apply the newer modemmanager commits from 1.22.0 to the LTS as part of
+        new hardware enablement including Quectel EM061K-GL/EM160/RM520N modems
+        (lp: #2067240)
+  
+     -- Atlas Yu <atlas.yu@canonical.com>  Thu, 18 Jul 2024 16:24:32 +0200
+  
+    modemmanager (1.20.0-1~ubuntu22.04.3) jammy; urgency=medium
+  
+      * Backport the newer modemmanager commits from 1.20.6 to the LTS
+        as part of new hardware enablement including Telit FN990 modem
+        (lp: #2047008)
+  
+     -- Laider Lai <laider.lai@canonical.com>  Wed, 20 Dec 2023 05:35:16 +0000
+  
 2023-08-21 modem-manager 1.20.0-2
 
   [ alfonsosanchezbeato <alfonso.sanchez-beato@canonical.com> ]
