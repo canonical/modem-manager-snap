@@ -1,9 +1,9 @@
-snapcraft-version: 8.14.5.post106
-snapcraft-started-at: '2026-04-27T18:41:18.171430Z'
+snapcraft-version: 9.3.0.post32+gddde65fa2
+snapcraft-started-at: '2026-12-17T13:37:21.412553Z'
 snapcraft-os-release-id: ubuntu
 snapcraft-os-release-version-id: '26.04'
 name: modem-manager
-version: 1.25.95-3
+version: 1.25.95-4
 summary: ModemManager is a service which controls mobile broadband
 description: |
   ModemManager is a DBus-activated daemon which controls mobile broadband
@@ -205,17 +205,17 @@ parts:
 architectures:
 - armhf
 image-info:
-  build_url: https://launchpad.net/~snappy-hwe-team/+snap/modem-manager-snap-26/+build/3134479
+  build_url: https://launchpad.net/~snappy-hwe-team/+snap/modem-manager-snap-26/+build/3390928
 build-packages: []
 build-snaps: []
 primed-stage-packages:
-- libgudev-1.0-0=1:238-7build1
-- libmbim-glib4=1.32.0-2ubuntu1
+- libgudev-1.0-0:armhf=1:238-7build1
+- libmbim-glib4:armhf=1.32.0-2ubuntu1
 - libmbim-proxy=1.32.0-2ubuntu1
 - libmbim-utils=1.32.0-2ubuntu1
-- libmm-glib0=1.25.95-1ubuntu1
-- libqmi-glib5=1.38.0-1
+- libmm-glib0:armhf=1.25.95-1ubuntu1
+- libqmi-glib5:armhf=1.38.0-1
 - libqmi-proxy=1.38.0-1
 - libqmi-utils=1.38.0-1
-- libqrtr-glib0=1.2.2-2ubuntu1
+- libqrtr-glib0:armhf=1.2.2-2ubuntu1
 - modemmanager=1.25.95-1ubuntu1
