@@ -1,3 +1,17 @@
+2026-12-17 modem-manager 1.25.95-4
+
+  [ Meulengracht <the_meulengracht@hotmail.com> ]
+  * Set workflow permissions for snap-26
+    Merge pull request #24 from canonical/copilot/workflow-permissions-snap-26-c0c9cfbf
+
+  [ Philip Meulengracht <the_meulengracht@hotmail.com> ]
+  * spread.yaml: updates for UC26
+    Merge pull request #20 from lorenzo-medici/update-spread-uc26
+
+  [ Changes in primed packages ]
+  
+  No changes for primed packages
+  
 2026-04-27 modem-manager 1.25.95-3
 
   [ alfonsosanchezbeato <alfonso.sanchez-beato@canonical.com> ]
